@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Green_Network — Digital Products</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=1001" />
+  </head>
+  <body>
+
+
+
+
+
+    <div class="app-root" id="app-root">
+      <header class="mobile-appbar" id="mobile-appbar">
+        <button class="icon-button" id="btn-open-drawer" type="button" aria-label="Open menu">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+
+        <a class="brand" href="#/home" aria-label="Green_Network home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">
+            <span class="brand-name">Green_Network</span>
+            <span class="brand-sub">Digital products</span>
+          </span>
+        </a>
+
+        <div class="appbar-actions">
+          <button class="icon-button" id="btn-theme" type="button" aria-label="Toggle theme">
+            <span class="material-symbols-outlined" id="icon-theme">dark_mode</span>
+          </button>
+        </div>
+      </header>
+
+      <header class="desktop-navbar" id="desktop-navbar">
+        <div class="desktop-navbar-inner">
+          <a class="desktop-brand" href="#/home" aria-label="Green_Network home">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="desktop-brand-name">Green_Network</span>
+          </a>
+
+          <nav class="desktop-links" aria-label="Primary">
+            <a href="#/home" data-nav="home">Home</a>
+            <a href="#/store" data-nav="store">Store</a>
+            <a href="#/resources" data-nav="resources">Resources</a>
+            <a href="#/impact" data-nav="impact">Impact</a>
+            <a href="#/community" data-nav="community">Community</a>
+            <a href="#/challenges" data-nav="challenges">Challenges</a>
+          </nav>
+
+          <div class="desktop-actions">
+            <button class="ghost-button" id="desktop-theme" type="button">Theme</button>
+            <a class="ghost-button" id="link-login" href="#/login">Log in</a>
+            <a class="primary-button" id="link-signup" href="#/signup">Sign up</a>
+            <a class="ghost-button hidden" id="link-profile" href="#/profile">Profile</a>
+          </div>
+        </div>
+      </header>
+
+      <aside class="drawer" id="drawer" aria-hidden="true">
+        <div class="drawer-scrim" id="drawer-scrim"></div>
+        <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Menu">
+          <div class="drawer-header">
+            <div class="drawer-title">Menu</div>
+            <button class="icon-button" id="btn-close-drawer" type="button" aria-label="Close menu">
+              <span class="material-symbols-outlined">close</span>
+            </button>
+          </div>
+
+          <nav class="drawer-nav" aria-label="Drawer">
+            <a href="#/home"><span class="material-symbols-outlined">home</span>Home</a>
+            <a href="#/store"><span class="material-symbols-outlined">shopping_bag</span>Store</a>
+            <a href="#/report"><span class="material-symbols-outlined">edit_document</span>Waste reporting</a>
+            <a href="#/impact"><span class="material-symbols-outlined">monitoring</span>Impact tracker</a>
+            <a href="#/resources"><span class="material-symbols-outlined">school</span>Educational resources</a>
+            <a href="#/partnerships"><span class="material-symbols-outlined">handshake</span>Partnership & collaboration</a>
+            <a href="#/community"><span class="material-symbols-outlined">forum</span>Community hub</a>
+            <a href="#/challenges"><span class="material-symbols-outlined">flag</span>Challenges</a>
+          </nav>
+
+          <div class="drawer-footer">
+            <a class="drawer-auth" id="drawer-login" href="#/login">Log in</a>
+            <a class="drawer-auth primary" id="drawer-signup" href="#/signup">Sign up</a>
+            <a class="drawer-auth hidden" id="drawer-profile" href="#/profile">Profile</a>
+            <button class="drawer-auth hidden" id="drawer-logout" type="button">Log out</button>
+          </div>
+        </div>
+      </aside>
+
+      <main class="app-main" id="app-main">
+        <section class="screen is-active" id="screen-home" data-route="home" aria-hidden="false">
+          <div class="screen-inner">
+            <div class="hero">
+              <div class="hero-copy">
+                  <div class="eyebrow">Plastic Waste on Roads & Rivers</div>
+                  <h1 class="hero-title">Plastic pollution on roads and in waterways</h1>
+                  <p class="hero-sub">Plastic litter on roads frequently washes into storm drains and rivers, harming wildlife and creating persistent pollution hotspots. Learn how it moves, why reporting helps, and how to get involved.</p>
+                  <div class="hero-ctas">
+                    <a class="primary-button" href="#/report">Report litter</a>
+                    <a class="tonal-button" href="#/resources">Learn more</a>
+                  </div>
+                </div>
+
+              <div class="card hero-metrics">
+                <div class="metric-grid">
+                  <div class="metric">
+                    <div class="metric-value" id="metric-waste">0 kg</div>
+                    <div class="metric-label">Waste reported</div>
+                  </div>
+                  <div class="metric">
+                    <div class="metric-value" id="metric-co2">0 kg</div>
+                    <div class="metric-label">CO₂ avoided</div>
+                  </div>
+                  <div class="metric">
+                    <div class="metric-value" id="metric-points">0</div>
+                    <div class="metric-label">Impact points</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="section-head">
+              <h2 class="section-title">Plastic Waste on Roads & Rivers</h2>
+              <a class="link" href="#/resources">Educational resources</a>
+            </div>
+
+            <div class="stack" id="home-education">
+              <div class="card">
+                <div style="font-weight:900; margin-bottom:8px">The problem</div>
+                <div class="product-meta">Plastic items on streets (bags, bottles, wrappers) are frequently swept into storm drains during rain. From there they travel downstream into rivers and ultimately reach coastal areas, breaking into microplastics and harming aquatic life.</div>
+                <div style="margin-top:10px" class="product-meta">Estimated impact: hundreds of tonnes of plastic enter waterways yearly from urban runoff. Even small items can travel far and persist for decades.</div>
+              </div>
+
+              <div class="card">
+                <div style="font-weight:900; margin-bottom:8px">How plastic travels</div>
+                <ul class="product-meta" style="margin:0 0 0 18px; padding:0">
+                  <li>Wind and foot traffic move litter into gutters.</li>
+                  <li>Rainwater washes litter into storm drains and culverts.</li>
+                  <li>Storm drains discharge into streams and rivers, carrying debris downstream.</li>
+                  <li>Plastic breaks into microplastics that disperse through ecosystems.</li>
+                </ul>
+              </div>
+
+              <div class="card">
+                <div style="font-weight:900; margin-bottom:8px">Why report</div>
+                <div class="product-meta">Reporting litter hotspots helps local authorities prioritize clean-ups and infrastructure fixes (e.g., drain guards), supports advocacy for reduced packaging, and provides data for monitoring pollution trends.</div>
+              </div>
+
+              <div class="card">
+                <div style="font-weight:900; margin-bottom:8px">Get involved</div>
+                <div class="product-meta">Actions you can take:</div>
+                <ul class="product-meta" style="margin:6px 0 0 18px; padding:0">
+                  <li>Report litter or blocked drains using the "Report" button below.</li>
+                  <li>Join or organise a local clean-up and log collected items.</li>
+                  <li>Reduce single-use plastics and encourage nearby businesses to switch to alternatives.</li>
+                  <li>Share resources to raise awareness in your community.</li>
+                </ul>
+                <div style="margin-top:12px; display:flex; gap:8px">
+                  <a class="primary-button" href="#/report">Report now</a>
+                  <a class="tonal-button" href="#/resources">View guides</a>
+                </div>
+              </div>
+            </div>
+            <div class="section-head">
+              <h2 class="section-title">Quick actions</h2>
+            </div>
+            <div class="stack">
+              <div class="card action-card">
+                <div class="action-text">
+                  <div class="action-title">Track your impact</div>
+                  <div class="action-sub">Log activities and watch your totals grow.</div>
+                </div>
+                <a class="primary-button" href="#/impact">Open</a>
+              </div>
+
+              <div class="card action-card">
+                <div class="action-text">
+                  <div class="action-title">Learn with short resources</div>
+                  <div class="action-sub">Practical guides, checklists, and explainers.</div>
+                </div>
+                <a class="tonal-button" href="#/resources">Explore</a>
+              </div>
+
+              <div class="card action-card">
+                <div class="action-text">
+                  <div class="action-title">Join a challenge</div>
+                  <div class="action-sub">Weekly goals with community accountability.</div>
+                </div>
+                <a class="ghost-button" href="#/challenges">View</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" id="screen-store" data-route="store" aria-hidden="true">
+          <div class="screen-inner">
+            <div class="screen-head">
+              <h1 class="screen-title">Store</h1>
+              <div class="chip-row" id="store-chips"></div>
+            </div>
+            <div class="product-grid" id="store-products"></div>
+          </div>
+        </section>
+
+        <section class="screen" id="screen-report" data-route="report" aria-hidden="true">
+          <div class="screen-inner">
+            <h1 class="screen-title">Waste reporting</h1>
+
+            <form class="card form" id="form-report" autocomplete="on">
+              <div class="field">
+                <label for="report-type">Waste type</label>
+                <select id="report-type" name="type" required>
+                  <option value="">Select</option>
+                  <option value="Plastic">Plastic</option>
+                  <option value="Paper">Paper</option>
+                  <option value="Glass">Glass</option>
+                  <option value="Metal">Metal</option>
+                  <option value="Organic">Organic</option>
+                  <option value="E-waste">E-waste</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="report-amount">Amount (kg)</label>
+                <input id="report-amount" name="amount" type="number" min="0.1" step="0.1" inputmode="decimal" placeholder="e.g. 1.5" required />
+              </div>
+
+              <div class="field">
+                <label for="report-location">Location (optional)</label>
+                <input id="report-location" name="location" type="text" placeholder="City / area" />
+              </div>
+
+              <button class="primary-button" type="submit">Submit report</button>
+            </form>
+
+            <div class="section-head">
+              <h2 class="section-title">Recent reports</h2>
+            </div>
+            <div class="stack" id="report-history"></div>
+          </div>
+        </section>
+
+        <section class="screen" id="screen-impact" data-route="impact" aria-hidden="true">
+          <div class="screen-inner">
+            <h1 class="screen-title">Impact tracker</h1>
+
+            <div class="stats-grid">
+              <div class="card stat">
+                <div class="stat-label">Total waste diverted</div>
+                <div class="stat-value" id="impact-total-waste">0 kg</div>
+              </div>
+              <div class="card stat">
+                <div class="stat-label">CO₂ avoided</div>
+                <div class="stat-value" id="impact-total-co2">0 kg</div>
+              </div>
+              <div class="card stat">
+                <div class="stat-label">Impact points</div>
+                <div class="stat-value" id="impact-total-points">0</div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <div class="card-title">Log an activity</div>
+              </div>
+
+              <form class="form" id="form-activity" autocomplete="on">
+                <div class="field">
+                  <label for="activity-type">Activity</label>
+                  <select id="activity-type" name="type" required>
+                    <option value="">Select</option>
+                    <option value="Recycling">Recycling</option>
+                    <option value="Composting">Composting</option>
+                    <option value="Public transport">Public transport</option>
+                    <option value="Refill/Reuse">Refill/Reuse</option>
+                    <option value="Energy saving">Energy saving</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="activity-points">Points</label>
+                  <input id="activity-points" name="points" type="number" min="1" step="1" inputmode="numeric" placeholder="e.g. 20" required />
+                </div>
+
+                <button class="tonal-button" type="submit">Add to timeline</button>
+              </form>
+            </div>
+
+            <div class="section-head">
+              <h2 class="section-title">Activity timeline</h2>
+            </div>
+            <div class="stack" id="impact-timeline"></div>
+          </div>
+        </section>
+
+        <section class="screen" id="screen-resources" data-route="resources" aria-hidden="true">
+          <div class="screen-inner">
+            <div class="screen-head">
+              <h1 class="screen-title">Educational resources</h1>
+              <div class="chip-row" id="resource-chips"></div>
+            </div>
+            <div class="resource-grid" id="resource-list"></div>
+          </div>
+        </section>
+
+        <section class="screen" id="screen-partnerships" data-route="partnerships" aria-hidden="true">
+          <div class="screen-inner">
+            <h1 class="screen-title">Partnership & collaboration</h1>
+
+            <div class="stack" id="partnership-cards"></div>
+
+            <div class="card">
+              <div class="card-head">
+                <div class="card-title">Work with us</div>
+              </div>
+
+              <form class="form" id="form-partner" autocomplete="on">
+                <div class="field">
+                  <label for="partner-name">Name</label>
+                  <input id="partner-name" name="name" type="text" placeholder="Your name" required />
+                </div>
+                <div class="field">
+                  <label for="partner-org">Organization</label>
+                  <input id="partner-org" name="org" type="text" placeholder="Company / community" required />
+                </div>
+                <div class="field">
+                  <label for="partner-email">Email</label>
+                  <input id="partner-email" name="email" type="email" placeholder="you@example.com" required />
+                </div>
+                <button class="primary-button" type="submit">Send request</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" id="screen-community" data-route="community" aria-hidden="true">
+          <div class="screen-inner">
+            <h1 class="screen-title">Community engagement hub</h1>
+
+            <div class="card">
+              <div class="card-head">
+                <div class="card-title">Start a post</div>
+              </div>
+
+              <form class="form" id="form-post" autocomplete="off">
+                <div class="field">
+                  <label for="post-text">Message</label>
+                  <textarea id="post-text" name="text" rows="3" placeholder="Share an idea, event, or tip" required></textarea>
+                </div>
+                <button class="tonal-button" type="submit">Post</button>
+              </form>
+            </div>
+
+            <div class="section-head">
+              <h2 class="section-title">Latest from the community</h2>
+            </div>
+            <div class="stack" id="community-feed"></div>
+          </div>
+        </section>
+
+        <section class="screen" id="screen-challenges" data-route="challenges" aria-hidden="true">
+          <div class="screen-inner">
+            <h1 class="screen-title">Challenges</h1>
+            <div class="stack" id="challenge-list"></div>
+          </div>
+        </section>
+
+        <section class="screen" id="screen-login" data-route="login" aria-hidden="true">
+          <div class="screen-inner narrow">
+            <div class="card auth-card">
+              <h1 class="screen-title">Log in</h1>
+
+              <form class="form" id="form-login" autocomplete="on">
+                <div class="field">
+                  <label for="login-email">Email</label>
+                  <input id="login-email" name="email" type="email" placeholder="you@example.com" required />
+                </div>
+
+                <div class="field">
+                  <label for="login-password">Password</label>
+                  <input id="login-password" name="password" type="password" placeholder="Your password" required />
+                </div>
+
+                <button class="primary-button" type="submit">Log in</button>
+              </form>
+
+              <div class="auth-foot">
+                <span>New here?</span>
+                <a class="link" href="#/signup">Create an account</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" id="screen-signup" data-route="signup" aria-hidden="true">
+          <div class="screen-inner narrow">
+            <div class="card auth-card">
+              <h1 class="screen-title">Sign up</h1>
+
+              <form class="form" id="form-signup" autocomplete="on">
+                <div class="field">
+                  <label for="signup-name">Name</label>
+                  <input id="signup-name" name="name" type="text" placeholder="Your name" required />
+                </div>
+
+                <div class="field">
+                  <label for="signup-email">Email</label>
+                  <input id="signup-email" name="email" type="email" placeholder="you@example.com" required />
+                </div>
+
+                <div class="field">
+                  <label for="signup-password">Password</label>
+                  <input id="signup-password" name="password" type="password" placeholder="Create a password" required />
+                </div>
+
+                <button class="primary-button" type="submit">Create account</button>
+              </form>
+
+              <div class="auth-foot">
+                <span>Already have an account?</span>
+                <a class="link" href="#/login">Log in</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" id="screen-profile" data-route="profile" aria-hidden="true">
+          <div class="screen-inner">
+            <div class="profile-head">
+              <h1 class="screen-title">Profile</h1>
+              <button class="ghost-button" id="btn-logout" type="button">Log out</button>
+            </div>
+
+            <div class="dashboard">
+              <aside class="dashboard-sidebar" aria-label="Dashboard">
+                <button class="sidebar-item is-active" type="button" data-profile-tab="overview">Overview</button>
+                <button class="sidebar-item" type="button" data-profile-tab="purchases">Purchases</button>
+                <button class="sidebar-item" type="button" data-profile-tab="settings">Settings</button>
+              </aside>
+
+              <div class="dashboard-content">
+                <div class="profile-panel is-active" data-profile-panel="overview">
+                  <div class="stack">
+                    <div class="card">
+                      <div class="card-head">
+                        <div class="card-title">Account</div>
+                      </div>
+                      <div class="kv">
+                        <div class="kv-row">
+                          <div class="kv-key">Name</div>
+                          <div class="kv-value" id="profile-name">—</div>
+                        </div>
+                        <div class="kv-row">
+                          <div class="kv-key">Email</div>
+                          <div class="kv-value" id="profile-email">—</div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="card">
+                      <div class="card-head">
+                        <div class="card-title">Impact snapshot</div>
+                      </div>
+                      <div class="metric-grid">
+                        <div class="metric">
+                          <div class="metric-value" id="profile-waste">0 kg</div>
+                          <div class="metric-label">Waste reported</div>
+                        </div>
+                        <div class="metric">
+                          <div class="metric-value" id="profile-co2">0 kg</div>
+                          <div class="metric-label">CO₂ avoided</div>
+                        </div>
+                        <div class="metric">
+                          <div class="metric-value" id="profile-points">0</div>
+                          <div class="metric-label">Impact points</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Purchases panel removed -->
+
+                <div class="profile-panel" data-profile-panel="settings">
+                  <div class="card">
+                    <div class="card-head">
+                      <div class="card-title">Appearance</div>
+                    </div>
+                    <button class="tonal-button" id="profile-theme" type="button">Toggle theme</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="screen" id="screen-notfound" data-route="notfound" aria-hidden="true">
+          <div class="screen-inner narrow">
+            <div class="card">
+              <h1 class="screen-title">Page not found</h1>
+              <a class="primary-button" href="#/home">Go home</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <nav class="bottom-nav" id="bottom-nav" aria-label="Bottom navigation">
+        <a class="bottom-tab" href="#/home" data-tab="home">
+          <span class="material-symbols-outlined">home</span>
+          <span class="tab-label">Home</span>
+        </a>
+        <a class="bottom-tab" href="#/report" data-tab="report">
+          <span class="material-symbols-outlined">edit_document</span>
+          <span class="tab-label">Report</span>
+        </a>
+        <a class="bottom-tab" href="#/impact" data-tab="impact">
+          <span class="material-symbols-outlined">monitoring</span>
+          <span class="tab-label">Impact</span>
+        </a>
+        <a class="bottom-tab" href="#/resources" data-tab="resources">
+          <span class="material-symbols-outlined">school</span>
+          <span class="tab-label">Learn</span>
+        </a>
+      </nav>
+
+      <div class="toast-stack" id="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+      <!-- Checkout modal removed -->
+    </div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
